@@ -1,1 +1,1 @@
-Welcome to the ProjecteDQ wiki!
+Aqui tenemos la arquitectura utilizada en nuestro proyecto
