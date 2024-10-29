@@ -1,1 +1,11 @@
-Welcome to the ProjecteDQ wiki!
+# Setup para el proyecto
+
+## Requisitos previos
+Antes de comenzar, asegúrate de tener instaladas las siguientes herramientas:
+- **Node.js** (versión 14 o superior)
+- **Git**
+
+## Clonación del repositorio
+1. Clona el repositorio en tu máquina local:
+   git clone git@github.com:DAWQuim/ProjecteDQ.git
+
