@@ -8,4 +8,4 @@ Antes de comenzar, asegúrate de tener instaladas las siguientes herramientas:
 ## Clonación del repositorio
 1. Clona el repositorio en tu máquina local:
    git clone git@github.com:DAWQuim/ProjecteDQ.git
-
+2. Acceder al repositorio donde lo has clonado y empezar a trabajar con él.
