@@ -1,1 +1,1 @@
-asda
+Aqui tenemos todas las pautas de contribucion que hemos realizado en nuestro proyecto
